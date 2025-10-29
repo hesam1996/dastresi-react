@@ -205,7 +205,7 @@ function App() {
             <WhyChooseUsComponent
               title="مشاوره تخصصی برای خرید محصول"
               description="برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترین انتخاب رو انجام دهید"
-              image="/public/images/icons/icon1.png"
+              image="/images/icons/icon1.png"
               key={1000}
             />
           </div>
@@ -214,7 +214,7 @@ function App() {
             <WhyChooseUsComponent
               title="قیمت مناسب با بالاترین کیفیت"
               description="گروه دسترسی در تلاش است که کالای با کیفیت را با مناسب‌ترین قیمت به دست شما برساند."
-              image="/public/images/icons/icon2.png"
+              image="/images/icons/icon2.png"
               key={1000}
             />
           </div>
@@ -223,7 +223,7 @@ function App() {
             <WhyChooseUsComponent
               title="ارسال سریع"
               description="ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت می گیرد."
-              image="/public/images/icons/icon3.png"
+              image="/images/icons/icon3.png"
               key={1000}
             />
           </div>
@@ -232,7 +232,7 @@ function App() {
             <WhyChooseUsComponent
               title="امکان خرید حضوری"
               description="مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت مراجعه نمایید."
-              image="/public/images/icons/icon4.png"
+              image="/images/icons/icon4.png"
               key={1000}
             />
           </div>
