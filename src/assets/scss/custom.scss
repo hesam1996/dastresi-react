@@ -1,0 +1,27 @@
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+$theme-colors: map-merge(
+  $theme-colors,
+  (
+    "primary": #0a5abd,
+    "secondary": #fe5f55,
+    "info": #0a295a,
+    "grey": #f7f8fa,
+  )
+);
+
+$body-color: rgba(0, 0, 0, 0.6);
+$body-bg: #fafafa;
+$font-family-base: "shabnam";
+$font-size-base: 14px;
+
+$btn-padding-y-sm: 12px;
+$btn-padding-x-sm: 24px;
+$btn-border-radius-sm: 14px;
+
+$input-border-radius: 12px;
+$input-padding-y-sm: 10px;
+
+@import "bootstrap/scss/bootstrap.scss";

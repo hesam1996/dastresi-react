@@ -1,0 +1,157 @@
+@font-face {
+  font-family: "shabnam";
+  src: url("../fonts/Shabnam-Medium-FD.woff") format("woff");
+}
+
+body {
+  direction: rtl;
+}
+
+* {
+  box-sizing: border-box;
+  outline: 0 !important;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--body-color);
+}
+
+.mw-100px {
+  max-width: 100px;
+}
+
+.w-64px {
+  width: 64px;
+}
+
+.my_shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.br-10px {
+  border-radius: 10px;
+}
+
+.br-30px {
+  border-radius: 30px;
+}
+
+.bg-dark-grey {
+  background-color: #e2e2e2;
+}
+
+.minHeight60px {
+  min-height: 60px;
+}
+
+.lineHeight30px {
+  line-height: 30px;
+}
+
+.lineHeight20px {
+  line-height: 20px;
+}
+
+.mw-120px {
+  max-width: 120px;
+}
+
+.objectFitCover {
+  object-fit: cover;
+}
+
+header {
+  padding: 30px 0 0 0;
+}
+
+.header_top ul li a {
+  color: #a3a3a3;
+}
+
+.header_top ul li a:hover {
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.top_cart span {
+  top: -10px;
+  right: -10px;
+  width: 25px;
+  height: 25px;
+  line-height: 25px;
+  border-radius: 50%;
+}
+
+.header_search {
+  min-width: 350px;
+  background-color: #f7f8fa;
+}
+
+.header_search svg {
+  right: 14px;
+}
+
+.header_search input:focus {
+  background-color: #fff;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+.header_bottom .active_menu {
+  color: #fe5f55 !important;
+  border-bottom: 2px solid #fe5f55;
+}
+
+.header_bottom ul li a {
+  display: flex;
+  padding-bottom: 14px;
+}
+
+.mySwiper {
+  --swiper-navigation-color: #494949 !important;
+  --swiper-navigation-size: 35px !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background: #fff;
+  border-radius: 50%;
+  padding: 10px;
+  color: #000;
+  transition: 0.3s ease;
+}
+
+.mobile_menu {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 999999;
+}
+
+.mobile_menu > ul {
+  width: 40%;
+  height: 100vh;
+  background-color: #fff;
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 30px 30px 100px 30px;
+}
+
+.mobile_menu .close_icon {
+  position: absolute;
+  left: -100px;
+  top: 0;
+}
+
+.cursorPointer {
+  cursor: pointer;
+}
